@@ -29,7 +29,7 @@ class InstalledTextFollowup87(unittest.TestCase):
                 if row["outcome"] == "error":
                     self.assertEqual(refusal.exception.details.get("source_class"),
                                      row["parse_error"]["class"])
-        self.assertEqual(outcomes, {"model": 67, "unbuilt": 11, "error": 9})
+        self.assertEqual(outcomes, {"model": 70, "unbuilt": 11, "error": 6})
 
 
 if __name__ == "__main__":

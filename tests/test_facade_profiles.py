@@ -95,23 +95,14 @@ class InstalledProfiles(unittest.TestCase):
             self.assertEqual(formula.to_latex(formatter_options=formatted["formatterOptions"]),
                              formatted["expected"]["latex"])
 
-    def test_typed_refusal_release_and_success_reuse(self):
-        original = self.kernel._free
-        released = []
-        def free(pointer):
-            released.append(pointer)
-            original(pointer)
-        self.kernel._free = free
-        try:
-            document = json.loads(json.dumps(self.typed["rows"][0]["document"]))
-            document["root"] = ["unknown-tag"]
-            with self.assertRaises(plurimath.FacadeError):
-                self.kernel.from_source_model(document)
-            self.assertEqual(len(released), 1)
-            self.assertEqual(self.kernel.parse("1", "asciimath").to_latex(), "1")
-            self.assertEqual(len(released), 3)
-        finally:
-            self.kernel._free = original
+    def test_typed_refusal_and_success_reuse(self):
+        # The PyO3 transport returns an owned Python str per reply: there
+        # is no pointer to release, so this pins the reuse contract only.
+        document = json.loads(json.dumps(self.typed["rows"][0]["document"]))
+        document["root"] = ["unknown-tag"]
+        with self.assertRaises(plurimath.FacadeError):
+            self.kernel.from_source_model(document)
+        self.assertEqual(self.kernel.parse("1", "asciimath").to_latex(), "1")
 
 
 if __name__ == "__main__":
