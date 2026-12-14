@@ -1,8 +1,10 @@
 # Plurimath Python
 
 The Plurimath wheel exposes native formula parsing, common models and writers
-through `parse`, `from_model` and `Formula.write`. Format support is qualified
-and incomplete; native refusals identify capabilities that remain unported.
+through `parse`, `from_model` and `Formula.write`, bound to the plurimath-rs
+engines through a PyO3 extension module (`plurimath._plurimath_native`; Python
+3.10+, one abi3 wheel per platform). Format support is qualified and incomplete;
+native refusals identify capabilities that remain unported.
 
 CI replays the shared plurimath-testsuite corpus through the built wheel at the
 commit the Ruby gem uses, pinned in `tests/testsuite-pin.json`. Each target of
@@ -30,25 +32,16 @@ indeterminate outcomes. The bundled kernel accepts three request profiles:
   The sealed corpus includes all 13 published Monte Carlo profiles, calibration,
   implicit propagation and the supported Annex H examples.
 
-Call `plurimath.initialize()` once to verify and load the bundled library
-before a strict request-processing loop. Initialization returns the reusable
-kernel. Requests use that same kernel without reading the filesystem or
-environment.
+Call `plurimath.initialize()` once to load the kernel before a strict
+request-processing loop. Initialization returns the reusable kernel. Requests
+use that same kernel without reading the filesystem or environment.
 
-Install the matching platform wheel. The bundled library is checked against
-its build receipt before loading. `NumericKernel(path)` is also available
-for callers that manage an explicit ABI-v1 library. The serialized evaluation API accepts AST requests from a caller or parser.
-Formula text is handled separately by `parse(text, input_format)`.
-
-Windows x86_64 wheels bundle `plurimath_numeric.dll` and use the separately sealed
-`native-source.win_amd64.json`; Linux defaults remain in `native-source.json`.
-To prepare Windows notices on a source-validation host, run `scripts/build-wheel.py`
-with `--platform-tag win_amd64 --prepare-dir DIR --target-metadata WINDOWS_METADATA`
-and the usual pinned source, library and source metadata arguments. This verifies
-the AMD64 PE image, clean source pins, both metadata seals and target dependency
-identities. Build the wheel on Windows with the prepared `build-info.json` as
-`PLURIMATH_NATIVE_RECEIPT` and the DLL as `PLURIMATH_NATIVE`; neither variable is
-needed by the installed runtime.
+Install the matching platform wheel; the engines ride inside the extension, so
+no native library discovery, receipt or environment override is involved. Source
+builds require Git and a Rust toolchain: `maturin develop` builds and installs
+the extension in the active environment. The serialized evaluation API accepts
+AST requests from a caller or parser. Formula text is handled separately by
+`parse(text, input_format)`.
 
 The `validate_coverage` GUM operation compares caller-supplied coverage metadata with the documented Ruby compatibility semantics. Its diagnostic result carries the source metadata trust boundary.
 
@@ -56,10 +49,8 @@ The native format facade is being implemented separately from serialized numeric
 evaluation. `parse(text, input_format)` returns a `Formula` whose `model` is the
 canonical native `{class, fields}` common-model wire; the six `to_*` methods call
 the Rust writers. Python contains no parser, converter or writer implementation.
-`FacadeKernel(library_path)` provides an explicit native context. Packaged format
-calls use a separately pinned facade library and receipt, without environment
-overrides. Build with both `PLURIMATH_FACADE_NATIVE` and
-`PLURIMATH_FACADE_RECEIPT` to include that component.
+`FacadeKernel()` provides an explicit native context over the extension; a
+source checkout without a maturin build raises `FacadeUnavailableError`.
 
 This candidate is incomplete: the first source-backed AsciiMath slice and its
 six writers are qualified, while the native core is expanding toward the promised
@@ -92,10 +83,12 @@ Hash key kinds and numeric types; it does not preserve Ruby object identity or c
 Document transport does not imply support for every typed writer or formatter value.
 Unported behavior, Float display and native resource limits remain explicit refusals.
 
-The reusable `native-wheel.yml` CI workflow consumes checksum-sealed native artifacts
-from the canonical producer and checks fresh installed wheels on Linux and Windows.
-Its caller must supply the exact facade source and both platform input artifacts;
-this repository does not invent a public native source location or publish releases.
+`ci.yml` builds the extension in place on Linux, macOS and Windows (Python 3.10
+and 3.12) and runs the suite; `wheels.yml` builds one release wheel per platform
+from the engine revisions pinned in `native/Cargo.toml`, smokes the installed
+wheel on the platform that built it (inside the musllinux container for the musl
+tier), and uploads it as an artifact. Publishing to PyPI is the separate,
+owner-gated `publish.yml` (trusted publishing).
 
 
 PMA measured and quantity input preparation is documented in [docs/pma.md](docs/pma.md).

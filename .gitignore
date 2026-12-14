@@ -1,4 +1,9 @@
-/build/
-/dist/
-*.egg-info/
+target/
+dist/
+.venv/
+venv/
 __pycache__/
+*.so
+*.dylib
+*.dll
+*.egg-info/

@@ -1,17 +1,23 @@
 [build-system]
-requires = ["setuptools>=69", "wheel>=0.43"]
-build-backend = "setuptools.build_meta"
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
 
 [project]
 name = "plurimath"
 version = "0.1.0"
-description = "Native Plurimath formula parsing, writers and serialized evaluation"
-requires-python = ">=3.9"
-license = {file = "LICENSE"}
+description = "Native Plurimath formula parsing, writers and serialized evaluation, bound to the plurimath-rs engines through PyO3"
 readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
 
-[tool.setuptools]
-license-files = ["LICENSE", "NOTICE"]
+[project.optional-dependencies]
+test = ["pytest"]
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.maturin]
+manifest-path = "native/Cargo.toml"
+module-name = "plurimath._plurimath_native"
+python-source = "src"
+python-packages = ["plurimath", "plurimath_numeric"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

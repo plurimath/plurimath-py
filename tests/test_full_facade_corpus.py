@@ -18,24 +18,18 @@ class FullInstalledFacadeCorpus(unittest.TestCase):
         cls.kernel = initialize_facade()
 
     def setUp(self):
+        # The PyO3 transport returns an owned Python str per reply: there
+        # is no pointer to release, so only the request count is asserted.
         self.requests = 0
-        self.frees = 0
-        self.original_request = self.kernel._request
-        self.original_free = self.kernel._free
+        self.original_request = self.kernel.request_json
         def request(*args):
             self.requests += 1
             return self.original_request(*args)
-        def free(pointer):
-            self.frees += 1
-            return self.original_free(pointer)
-        self.kernel._request = request
-        self.kernel._free = free
+        self.kernel.request_json = request
 
     def tearDown(self):
-        self.kernel._request = self.original_request
-        self.kernel._free = self.original_free
+        self.kernel.request_json = self.original_request
         self.assertGreater(self.requests, 0)
-        self.assertEqual(self.requests, self.frees)
 
     def check_writer(self, construct, output_format, options, expected):
         if "output" in expected:

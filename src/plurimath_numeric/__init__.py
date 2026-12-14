@@ -1,28 +1,24 @@
-"""Thin ABI-v1 consumer. The Rust library owns all numeric semantics."""
-import ctypes
+"""Thin consumer of the PyO3 numeric transport. The Rust engine owns all
+numeric semantics."""
 import json
 
+try:  # the wheel's PyO3 extension over the plurimath-rs engines
+    from plurimath import _plurimath_native as _extension
+except ImportError:  # pragma: no cover - a source checkout without a maturin build
+    _extension = None
+
+
 class NumericKernel:
-    def __init__(self, library_path):
-        self._library = ctypes.CDLL(str(library_path))
-        self._library.plurimath_numeric_abi_version.restype = ctypes.c_uint32
-        if self._library.plurimath_numeric_abi_version() != 1:
+    def __init__(self, library_path=None):
+        # The PyO3 extension rides the wheel; the ctypes library-path
+        # pipeline is gone.
+        if _extension is None or library_path is not None:
+            raise RuntimeError("this installation has no native numeric kernel")
+        if _extension.numeric_abi_version() != 1:
             raise RuntimeError("unsupported numeric kernel ABI")
-        self._library.plurimath_numeric_evaluate.argtypes = [ctypes.c_void_p, ctypes.c_size_t]
-        self._library.plurimath_numeric_evaluate.restype = ctypes.c_void_p
-        self._library.plurimath_numeric_result_free.argtypes = [ctypes.c_void_p]
-        self._library.plurimath_numeric_result_free.restype = None
 
     def evaluate_json(self, text):
-        data = text.encode("utf-8")
-        source = ctypes.create_string_buffer(data)
-        pointer = self._library.plurimath_numeric_evaluate(source, len(data))
-        if not pointer:
-            raise RuntimeError("numeric kernel runtime failure")
-        try:
-            return ctypes.string_at(pointer).decode("utf-8")
-        finally:
-            self._library.plurimath_numeric_result_free(pointer)
+        return _extension.numeric_evaluate_json(text)
 
     def evaluate(self, request):
         return json.loads(self.evaluate_json(json.dumps(request, ensure_ascii=False, separators=(",", ":"))))

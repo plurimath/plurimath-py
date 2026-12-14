@@ -1,8 +1,10 @@
-import ctypes
+
 import json
 from hashlib import sha256
 from pathlib import Path
 import unittest
+
+import plurimath
 from unittest.mock import patch
 
 from plurimath.facade import (FacadeKernel, Formula, SourceFormula,
@@ -69,21 +71,17 @@ class PublicAPI(unittest.TestCase):
             with self.assertRaises(FacadeProtocolError):
                 SourceFormula._from_reply({"model": document}, self.kernel)
 
-    def test_native_reply_freed_before_malformed_reply_refusal(self):
-        kernel = FacadeKernel.__new__(FacadeKernel)
-        for data in (b"not-json", b"{}", b'{"abi_version":true,"ok":true}'):
-            buffer = ctypes.create_string_buffer(data)
-            pointer = ctypes.addressof(buffer)
-            freed = []
-            kernel._request = lambda *args: pointer
-            kernel._free = freed.append
-            with self.assertRaises(FacadeProtocolError):
-                kernel.request_json("{}")
-            self.assertEqual(freed, [pointer])
-        kernel._request = lambda *args: None
-        kernel._free = lambda *args: self.fail("NULL must not be freed")
-        with self.assertRaises(FacadeProtocolError):
-            kernel.request_json("{}")
+    def test_the_extension_contract_replaces_the_pointer_discipline(self):
+        # The PyO3 transport returns an owned Python str per reply, so the
+        # ctypes pointer-freeing discipline has no surface; the kernels
+        # agree on ABI 1 and the facade stays reusable after a refusal.
+        from plurimath import _plurimath_native as extension
+        self.assertEqual(extension.facade_abi_version(), 1)
+        self.assertEqual(extension.numeric_abi_version(), 1)
+        kernel = FacadeKernel()
+        with self.assertRaises(plurimath.FacadeError):
+            kernel.request_json("{")
+        self.assertEqual(kernel.parse("1", "asciimath").to_latex(), "1")
 
 
 if __name__ == "__main__":

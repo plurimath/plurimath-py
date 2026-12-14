@@ -2,11 +2,11 @@
   "schema": "plurimath-python-source-fixture/1",
   "repository": "https://github.com/plurimath/plurimath-rs",
   "path": "plurimath-facade/fixtures/text-closure-followup/residual-shapes.json",
-  "sha256": "2b3605445e94025125f8155e7642dcd9919cb8f658baf54c8d6da5ad7ec238a0",
-  "status": "byte-identical to the integrated public plurimath-rs commit",
-  "source": "Ruby plurimath 0a1df68a5903d43da13b1e1ef85b6c0523feb1b4 Math.parse outcomes",
+  "sha256": "4342362e35e770e922706b59278e4e8f7e05438523b65cb197bd9e4aeb6eae48",
+  "status": "byte-identical to the integrated public plurimath-rs main (the round-3 LaTeX vocabulary)",
+  "source": "Ruby plurimath Math.parse outcomes after the round-3 LaTeX coverage wave (KaTeX corpus 123/128)",
   "rows": 87,
-  "commit": "790e1c9a0cc360e009a5e050d6fd27e108b15912",
+  "commit": "ed8428f2c667b2d2b1d774ec4ee5d6704b844978",
   "text_followup_commits": [
     "12982ed",
     "d8acded9ab01d0a347ab302184061cf62ce1ca96"
