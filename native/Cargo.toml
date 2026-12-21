@@ -1,7 +1,7 @@
 [package]
 publish = false
 name = "plurimath-native"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "BSD-2-Clause"
 
@@ -10,10 +10,9 @@ name = "_plurimath_native"
 crate-type = ["cdylib"]
 
 [dependencies]
-# The engines with their PyO3 transports, pinned to the revisions the
-# wheel ships; bumped with the engines' release train.
-plurimath-facade = { git = "https://github.com/plurimath/plurimath-rs", rev = "fd0d4f3a08709085ce64c59e169fe152c41aba14", features = ["python-extension"] }
-plurimath-numeric = { git = "https://github.com/plurimath/plurimath-rs", rev = "fd0d4f3a08709085ce64c59e169fe152c41aba14", features = ["python-extension", "quantity"] }
+# The engine with its PyO3 transport, pinned to the revision the wheel
+# ships; bumped with the engine's release train.
+plurimath = { git = "https://github.com/plurimath/plurimath-rs", rev = "da5855db65d960f9810aa2455069ff63c4d4138b", features = ["python-extension", "quantity"] }
 # The module macro and types this crate names; abi3 keeps one wheel per
 # platform serving every Python >= 3.10 (pyproject's floor).
 pyo3 = { version = "0.29", features = ["extension-module", "abi3-py310"] }
