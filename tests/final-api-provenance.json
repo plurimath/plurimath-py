@@ -17,9 +17,9 @@
     {
       "source_path": "workspace/core-native/plurimath-rs-formatter-integrated/fixtures/formatter/ruby-contexts51.json",
       "destination": "tests/formatter-context-reference.json",
-      "sha256": "e8e0d6b088f3857bcdd543cce53963dd4c2d6c7032efe2d15f00a6cfcbe8635d",
+      "sha256": "c253ac241f1fadccceb89ee3ac9c5b2631ac649f9c70a103800273ff4729645d",
       "producer_commit": "60caa168253f78c3f83e4119d2cb2e233a064af6",
-      "ruby_source_commit": "ee9b1ce9481441584a34f5368f337f36da6725fd"
+      "ruby_source_commit": "eb22c1d5d28e4b78cdc1fb48aea33485e84afbc9"
     },
     {
       "source_path": "workspace/core-native/plurimath-rs-final-integrated/fixtures/formatter/ruby-typed11.json",
