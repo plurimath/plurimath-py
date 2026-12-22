@@ -48,13 +48,23 @@ jobs:
           python-version: '3.12'
       - name: Install the PUBLISHED release from PyPI
         shell: bash
-        # The CDN can lag the upload; retry instead of failing on a 404.
+        # The CDN can lag the upload; install the exact version this commit
+        # declares so an older release does not satisfy the loop early.
         run: |
-          for attempt in $(seq 1 12); do
-            python3 -m pip install --upgrade --no-cache-dir plurimath && break
-            echo "attempt $attempt: not visible yet; retrying"
+          want=$(python3 - <<'PY'
+          import pathlib
+          import re
+          print(re.search(r'\bversion\s*=\s*"([^"]+)"', pathlib.Path("pyproject.toml").read_text()).group(1))
+          PY
+          )
+          for attempt in $(seq 1 20); do
+            if python3 -m pip install --upgrade --no-cache-dir "plurimath==${want}"; then
+              exit 0
+            fi
+            echo "attempt $attempt: ${want} not visible yet; retrying"
             sleep 15
           done
+          exit 1
       - name: The installed version is this commit's version
         shell: bash
         run: |
