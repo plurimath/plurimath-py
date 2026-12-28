@@ -2,31 +2,31 @@
   "fixtures": [
     {
       "source_path": "workspace/core-native/plurimath-rs-lossless-wire/fixtures/source-values/typed-collisions.json",
-      "sha256": "f9564d7e589e83b63aed7334ce1102ae004070e8d21384f48108d1c93539da3e",
+      "sha256": "90d1358ca594c33d07e69c5164098cdde87a751fc8068b0674734703a68ec025",
       "destination": "tests/source-values-reference.json",
       "producer_commit": "b2681543f2de85b56fd20d9bc9d0fac3110f286c",
-      "ruby_source_commit": "ee9b1ce9481441584a34f5368f337f36da6725fd"
+      "ruby_source_commit": "fa437d980c665ec7220ac0d3b460ef26fac2953e"
     },
     {
       "source_path": "workspace/core-native/plurimath-rs-formatter-integrated/fixtures/formatter/ruby-standard66.json",
-      "sha256": "17f04af09b68c3a5441b0b21a930a48926700bff3f9c7506b77b5d6c0e9c6264",
+      "sha256": "e49013406b761f6d5a1134210b20401c9bf84b6b7737d7d5ae66a049d4f76af2",
       "destination": "tests/formatter-reference.json",
       "producer_commit": "60caa168253f78c3f83e4119d2cb2e233a064af6",
-      "ruby_source_commit": "ee9b1ce9481441584a34f5368f337f36da6725fd"
+      "ruby_source_commit": "fa437d980c665ec7220ac0d3b460ef26fac2953e"
     },
     {
       "source_path": "workspace/core-native/plurimath-rs-formatter-integrated/fixtures/formatter/ruby-contexts51.json",
       "destination": "tests/formatter-context-reference.json",
-      "sha256": "c253ac241f1fadccceb89ee3ac9c5b2631ac649f9c70a103800273ff4729645d",
+      "sha256": "c2318600a6e141dfbb28f0b5d3b3b8d18bcb3594dcc7d2f6ce65b697f35cd273",
       "producer_commit": "60caa168253f78c3f83e4119d2cb2e233a064af6",
-      "ruby_source_commit": "eb22c1d5d28e4b78cdc1fb48aea33485e84afbc9"
+      "ruby_source_commit": "fa437d980c665ec7220ac0d3b460ef26fac2953e"
     },
     {
       "source_path": "workspace/core-native/plurimath-rs-final-integrated/fixtures/formatter/ruby-typed11.json",
       "destination": "tests/typed-formatter-reference.json",
-      "sha256": "0ac9f9fa02b396da1891f94689fc6be4f64a8dbbf0067d57aa3066479b383a43",
+      "sha256": "a9c5eaf10a1fe889cb06d09e545d10512416363f8796ad35ab6f547541ec68cd",
       "producer_commit": "08ef32d11f3ff834a14ad9e56732b138b4e67f3a",
-      "ruby_source_commit": "ee9b1ce9481441584a34f5368f337f36da6725fd",
+      "ruby_source_commit": "fa437d980c665ec7220ac0d3b460ef26fac2953e",
       "generator": "tests/support/formatter/export-typed11.rb",
       "generator_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a"
     }

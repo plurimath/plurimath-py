@@ -1,8 +1,8 @@
 {
-  "profile": "actual-Rubyee9b-Standard-66/1",
-  "ruby_head": "ee9b1ce9481441584a34f5368f337f36da6725fd",
+  "profile": "actual-Rubyfa43-Standard-66/1",
+  "ruby_head": "fa437d980c665ec7220ac0d3b460ef26fac2953e",
   "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
-  "xml_engine": "Plurimath::XmlEngine::OxEngine",
+  "xml_engine": "Moxml/leptris",
   "source_sha256": "6c94b4dee742759d3c8faed6e85262077688efc53987a48df4b31dbeb8afca10",
   "normalization": "none",
   "cases": [
