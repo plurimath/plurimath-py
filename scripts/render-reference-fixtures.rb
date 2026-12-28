@@ -170,7 +170,8 @@ module ReferenceFixtures
       commit: commit.strip,
       version: Plurimath::VERSION,
       runtime: RUBY_DESCRIPTION,
-      xml_engine: Plurimath.xml_engine.name,
+      # Plurimath's XML layer is Moxml; the implementation is Moxml's adapter.
+      xml_engine: "Moxml/#{Plurimath::Xml.context.config.adapter_name}",
       generator_sha256: Digest::SHA256.file(__FILE__).hexdigest,
     }
   end

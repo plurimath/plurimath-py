@@ -78,30 +78,19 @@ process, network and library-load events are refused.
 
 ## Current pin
 
-`ci/native-build.json` pins public plurimath-rs 33c916c: c391496 — the plurimath
-0.12 writer parity of plurimath-rs#54–#57 (the quoted AsciiMath uncertainty
-call, operatorname for lcm and glb, a table's OMML delimiter order, OMML color
-run properties) — plus the enclosure refusals of plurimath-rs#58 (every
-AsciiMath enclosure and every LaTeX one but a box is refused; a menclose with no
-notation is an empty notation attribute), the OMML conformance writers of
-plurimath 0.12.7 (plurimath-rs#59: an absolute value's CT_DPr sequence with its
-run properties in the final ctrlPr, the groupChrPr spelling, a prescript's sPre
-order, the ST_OnOff values, and a text or literal written as a run), the
-escaped LaTeX left curly brace of plurimath 0.12.8 (plurimath-rs#60: `\{` is
-`Paren::Lcurly`, as `\}` is `Paren::Rcurly`, so every writer spells the brace),
-the signed zero exponent of plurimath 0.12.9 (plurimath-rs#61:
-`exponent_sign: plus` covers a zero exponent, as ISO 2533's tables typeset
-it) and the rhoella config path (plurimath-rs#62: the locale symbols are read
-through the `rhoella` crate's `number_format` once a `rhoella-cldr` data
-directory is attached — `initialize_facade()` attaches the installed package's
-— with the generated table as the fallback; the lock gains the `rhoella`
-crate, so `cargo_lock_sha256` moves), and the text entities of plurimath
-0.12.12 (plurimath-rs#63: a value-carrying Symbol and a Text write their
-characters, not the entity references a markup reader kept, in the LaTeX and
-AsciiMath writers alone — `&#xb0;C` is `°C` — while the MathML, OMML, HTML and
-UnicodeMath writers, the symbol tables and the lock are unchanged), on top of
-the text follow-up. Its final
-source seal is still pending on the Rust side, so the receipts keep
-`full_facade_complete` false. Readiness and merge need passing installed Linux
-and Windows evidence on this exact source and branch head.
+The PyO3 extension builds from public plurimath-rs pinned in `native/Cargo.toml`
+and sealed in `native/Cargo.lock`: rev `7646c907c76bf153cdd9e894d8dc298037e33f89`
+(release 0.1.5 — the Moxml-era nary mask placeholders, the metric-only mpadded
+zero tags, and the mpadded lspace/rspace/voffset reader of 0.1.4). `maturin
+develop --release` and the wheels workflow compile it; there is no C ABI recipe
+any more.
 
+`tests/` holds the reference fixtures re-rendered from the Ruby oracle at
+plurimath 0.12.39 (`scripts/render-reference-fixtures.rb`) with their guards,
+and the `ruby-0.12.39` corpus generation (`tests/corpus/provenance.json` names
+the oracle commit of every generation). `tests/testsuite-pin.json` pins
+plurimath-testsuite `71624660fe2ebe1a9170a8e6bef0673298d965ee` and selects six
+facade profiles: `writer-fidelity-v2`, `writer-delimiter-order-v1`,
+`writer-omml-conformance-v2`, `writer-escaped-brace-v2`,
+`writer-text-entities-v1` and `reader-mpadded-spacing-v2`;
+`tests/testsuite-expected-fail.json` lists no rows.

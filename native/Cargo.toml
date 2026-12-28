@@ -12,7 +12,7 @@ crate-type = ["cdylib"]
 [dependencies]
 # The engine with its PyO3 transport, pinned to the revision the wheel
 # ships; bumped with the engine's release train.
-plurimath = { git = "https://github.com/plurimath/plurimath-rs", rev = "da5855db65d960f9810aa2455069ff63c4d4138b", features = ["python-extension", "quantity"] }
+plurimath = { git = "https://github.com/plurimath/plurimath-rs", rev = "7646c907c76bf153cdd9e894d8dc298037e33f89", features = ["python-extension", "quantity"] }
 # The module macro and types this crate names; abi3 keeps one wheel per
 # platform serving every Python >= 3.10 (pyproject's floor).
 pyo3 = { version = "0.29", features = ["extension-module", "abi3-py310"] }

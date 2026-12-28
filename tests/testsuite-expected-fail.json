@@ -1,6 +1,8 @@
 {
-  "testsuite_commit": "f3a88fd79be8b3dc33c3fd0cec8d25c653f1cc89",
-  "native_source_commit": "790e1c9a0cc360e009a5e050d6fd27e108b15912",
+  "testsuite_commit": "71624660fe2ebe1a9170a8e6bef0673298d965ee",
+  "native_source_commit": "7646c907c76bf153cdd9e894d8dc298037e33f89",
   "note": "Rows of the pinned testsuite the native core does not match yet. Remove a row when it passes; the replay fails on listed rows that pass.",
-  "rows": {}
+  "rows": {
+    "latex/rejections.yaml#latex-tilde@refusal": "latex stage generation 5 supersedes the frozen refusal with latex-tilde.raw-r2 (latexmath 46ea0a1 made ~ a non-breaking space); the native follows Ruby 0.12.39 and accepts the input"
+  }
 }

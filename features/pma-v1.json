@@ -12,8 +12,8 @@
   "model_wire": "existing canonical {class,fields}; no independent Python PMA model/parser",
   "source_reference": {
     "path": "tests/pma-core-reference.json",
-    "sha256": "558a12c2d7c865a83eb4e2161d371874293f0f6b8f1c7edac5e6f081d1df04f4",
-    "ruby_source_commit": "ee9b1ce9481441584a34f5368f337f36da6725fd",
+    "sha256": "eba7233779fe387680759b6708ca91c5e93896782b2cca67882ed350669ec0b3",
+    "ruby_source_commit": "fa437d980c665ec7220ac0d3b460ef26fac2953e",
     "ruby_runtime": "4.0.7",
     "observed_common_models": 34,
     "observed_core_refusals": 64,
