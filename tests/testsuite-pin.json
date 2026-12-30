@@ -1,13 +1,14 @@
 {
   "repository": "plurimath/plurimath-testsuite",
-  "commit": "71624660fe2ebe1a9170a8e6bef0673298d965ee",
+  "commit": "298962d9acb4cc29133ec6681d450dc40ac4434f",
   "facade_profiles": [
     "writer-fidelity-v2",
     "writer-delimiter-order-v1",
     "writer-omml-conformance-v2",
     "writer-escaped-brace-v2",
     "writer-text-entities-v1",
-    "reader-mpadded-spacing-v2"
+    "reader-mpadded-spacing-v2",
+    "reader-mstack-geometry-v1"
   ],
   "source": "the submodules/plurimath-testsuite commit of plurimath/plurimath main",
   "provenance_sha256": "610caf4c5cc772b0b4b81325f20b990d82d3c8d022727d7cdfc5bbf3451cee2f"

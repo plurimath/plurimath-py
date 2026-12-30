@@ -79,18 +79,21 @@ process, network and library-load events are refused.
 ## Current pin
 
 The PyO3 extension builds from public plurimath-rs pinned in `native/Cargo.toml`
-and sealed in `native/Cargo.lock`: rev `7646c907c76bf153cdd9e894d8dc298037e33f89`
-(release 0.1.5 — the Moxml-era nary mask placeholders, the metric-only mpadded
-zero tags, and the mpadded lspace/rspace/voffset reader of 0.1.4). `maturin
-develop --release` and the wheels workflow compile it; there is no C ABI recipe
-any more.
+and sealed in `native/Cargo.lock`: rev `defb54f1a56c4114297ec1a31ceef264f38f24ec`
+(release 0.1.9 — the `<maction>` reader, the annotation-xml semantics content
+text, the MathML `ms` quotes, `mstyle` background and mstack geometry in the
+model, unknown MathML elements read as nil and the root as Math, and the
+AsciiMath partial-frac panic fix, on top of 0.1.5's Moxml-era nary mask
+placeholders and mpadded reader). `maturin develop --release` and the wheels
+workflow compile it; there is no C ABI recipe any more.
 
 `tests/` holds the reference fixtures re-rendered from the Ruby oracle at
-plurimath 0.12.39 (`scripts/render-reference-fixtures.rb`) with their guards,
-and the `ruby-0.12.39` corpus generation (`tests/corpus/provenance.json` names
+plurimath 0.12.43 (`scripts/render-reference-fixtures.rb`) with their guards,
+and the `ruby-0.12.43` corpus generation (`tests/corpus/provenance.json` names
 the oracle commit of every generation). `tests/testsuite-pin.json` pins
-plurimath-testsuite `71624660fe2ebe1a9170a8e6bef0673298d965ee` and selects six
+plurimath-testsuite `298962d9acb4cc29133ec6681d450dc40ac4434f` and selects seven
 facade profiles: `writer-fidelity-v2`, `writer-delimiter-order-v1`,
 `writer-omml-conformance-v2`, `writer-escaped-brace-v2`,
-`writer-text-entities-v1` and `reader-mpadded-spacing-v2`;
-`tests/testsuite-expected-fail.json` lists no rows.
+`writer-text-entities-v1`, `reader-mpadded-spacing-v2` and
+`reader-mstack-geometry-v1`; `tests/testsuite-expected-fail.json` lists the
+`latex-tilde@refusal` row.
