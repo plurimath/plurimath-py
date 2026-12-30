@@ -1,5 +1,5 @@
 {
-  "plurimath": "fa437d980c665ec7220ac0d3b460ef26fac2953e",
+  "plurimath": "1d5e6ef420053beffa75654759f9a98dc90b63eb",
   "ruby": "4.0.7",
   "rows": [
     {
@@ -301,7 +301,7 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nuexp(1.",
-        "cause": null,
+        "cause": "Plurimath::Errors::InvalidUncertainty",
         "category": null,
         "byte_offset": null
       }
@@ -921,7 +921,7 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\ndiff((5",
-        "cause": null,
+        "cause": "ArgumentError",
         "category": null,
         "byte_offset": null
       }
@@ -933,7 +933,7 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\ndiff((5",
-        "cause": null,
+        "cause": "ArgumentError",
         "category": null,
         "byte_offset": null
       }
@@ -945,7 +945,7 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\ndiff((2",
-        "cause": null,
+        "cause": "ArgumentError",
         "category": null,
         "byte_offset": null
       }
@@ -2273,9 +2273,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nuexp(10",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "constructor-arity",
+        "byte_offset": 14
       }
     },
     {
@@ -2285,9 +2285,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "constructor-arity",
+        "byte_offset": 17
       }
     },
     {
@@ -2297,9 +2297,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "constructor-argument",
+        "byte_offset": 10
       }
     },
     {
@@ -2309,9 +2309,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "constructor-argument",
+        "byte_offset": 8
       }
     },
     {
@@ -2321,9 +2321,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nucov(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "constructor-argument",
+        "byte_offset": 30
       }
     },
     {
@@ -2333,9 +2333,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd (1",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "adjacency",
+        "byte_offset": 4
       }
     },
     {
@@ -2345,9 +2345,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(3.85 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "adjacency",
+        "byte_offset": 16
       }
     },
     {
@@ -2357,9 +2357,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "adjacency",
+        "byte_offset": 6
       }
     },
     {
@@ -2369,9 +2369,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\ndiff ((",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "adjacency",
+        "byte_offset": 0
       }
     },
     {
@@ -2381,9 +2381,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd\n--",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "reserved-word",
+        "byte_offset": 4
       }
     },
     {
@@ -2393,9 +2393,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit\n--",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "reserved-word",
+        "byte_offset": 0
       }
     },
     {
@@ -2405,9 +2405,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nquantit",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "reserved-word",
+        "byte_offset": 0
       }
     },
     {
@@ -2417,9 +2417,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nquantit",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "reserved-word",
+        "byte_offset": 0
       }
     },
     {
@@ -2429,9 +2429,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(\"m",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-expression",
+        "byte_offset": 6
       }
     },
     {
@@ -2441,9 +2441,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(fu",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-expression",
+        "byte_offset": 9
       }
     },
     {
@@ -2453,9 +2453,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit()\n",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-expression",
+        "byte_offset": 5
       }
     },
     {
@@ -2465,9 +2465,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(((",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-expression",
+        "byte_offset": 23
       }
     },
     {
@@ -2477,9 +2477,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-expression",
+        "byte_offset": 24
       }
     },
     {
@@ -2489,9 +2489,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(Ωf",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-expression",
+        "byte_offset": 5
       }
     },
     {
@@ -2501,9 +2501,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-attachment",
+        "byte_offset": 25
       }
     },
     {
@@ -2513,9 +2513,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "plus-minus-spelling",
+        "byte_offset": 6
       }
     },
     {
@@ -2525,9 +2525,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 p",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "plus-minus-spelling",
+        "byte_offset": 6
       }
     },
     {
@@ -2537,9 +2537,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 ±",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "plus-minus-spelling",
+        "byte_offset": 6
       }
     },
     {
@@ -2549,9 +2549,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "measured-literal",
+        "byte_offset": 10
       }
     },
     {
@@ -2561,9 +2561,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(x +/- ",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "measured-literal",
+        "byte_offset": 1
       }
     },
     {
@@ -2573,9 +2573,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n10.3 +/",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "measured-literal",
+        "byte_offset": 0
       }
     },
     {
@@ -2585,9 +2585,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(3.85 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "shared-exponent",
+        "byte_offset": 15
       }
     },
     {
@@ -2597,9 +2597,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(3.85 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "shared-exponent",
+        "byte_offset": 17
       }
     },
     {
@@ -2609,9 +2609,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(3.85 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "shared-exponent",
+        "byte_offset": 13
       }
     },
     {
@@ -2621,9 +2621,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd((3",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "shared-exponent",
+        "byte_offset": 5
       }
     },
     {
@@ -2633,9 +2633,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n1.2e3\n-",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "shared-exponent",
+        "byte_offset": 0
       }
     },
     {
@@ -2645,9 +2645,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "relative",
+        "byte_offset": 12
       }
     },
     {
@@ -2657,9 +2657,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "relative",
+        "byte_offset": 10
       }
     },
     {
@@ -2669,9 +2669,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3% ",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "relative",
+        "byte_offset": 5
       }
     },
     {
@@ -2681,9 +2681,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 14
       }
     },
     {
@@ -2693,9 +2693,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 14
       }
     },
     {
@@ -2705,9 +2705,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 14
       }
     },
     {
@@ -2717,9 +2717,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 14
       }
     },
     {
@@ -2729,9 +2729,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 15
       }
     },
     {
@@ -2741,9 +2741,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 ~",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 6
       }
     },
     {
@@ -2753,9 +2753,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "distribution-tag",
+        "byte_offset": 14
       }
     },
     {
@@ -2765,9 +2765,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3 +",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-attachment",
+        "byte_offset": 24
       }
     },
     {
@@ -2777,9 +2777,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-attachment",
+        "byte_offset": 17
       }
     },
     {
@@ -2789,9 +2789,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n9.81 un",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-attachment",
+        "byte_offset": 0
       }
     },
     {
@@ -2801,9 +2801,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\ndiff(5 ",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-attachment",
+        "byte_offset": 5
       }
     },
     {
@@ -2813,9 +2813,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(J:",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 6
       }
     },
     {
@@ -2825,9 +2825,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(::",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 5
       }
     },
     {
@@ -2837,9 +2837,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(J:",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 14
       }
     },
     {
@@ -2849,9 +2849,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit((N",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 5
       }
     },
     {
@@ -2861,9 +2861,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(J:",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 8
       }
     },
     {
@@ -2873,9 +2873,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n::energ",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 0
       }
     },
     {
@@ -2885,9 +2885,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(J:",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "quantity-assertion",
+        "byte_offset": 8
       }
     },
     {
@@ -2897,9 +2897,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n10.3(2)",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "concise",
+        "byte_offset": 0
       }
     },
     {
@@ -2909,9 +2909,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(10.3(2",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "concise",
+        "byte_offset": 5
       }
     },
     {
@@ -2921,9 +2921,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n(680(41",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "concise",
+        "byte_offset": 4
       }
     },
     {
@@ -2933,9 +2933,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nustd(1.",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "concise",
+        "byte_offset": 10
       }
     },
     {
@@ -2945,9 +2945,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\n\n---- F",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "no-production",
+        "byte_offset": 0
       }
     },
     {
@@ -2957,9 +2957,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nx + y\n-",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "no-production",
+        "byte_offset": 0
       }
     },
     {
@@ -2969,9 +2969,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\ndiff(us",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "no-production",
+        "byte_offset": 19
       }
     },
     {
@@ -2981,9 +2981,9 @@
       "refusal": {
         "error": "Plurimath::Math::ParseError",
         "message": "[plurimath] Error: Failed to parse the following formula with type `pma`.\n[plurimath] Please first manually validate the formula.\n[plurimath] If this is a bug, please report the formula at our issue tracker at:\n[plurimath] https://github.com/plurimath/plurimath/issues\n---- FORMULA BEGIN ----\nunit(m)",
-        "cause": null,
-        "category": null,
-        "byte_offset": null
+        "cause": "Parslet::ParseFailed",
+        "category": "unit-attachment",
+        "byte_offset": 8
       }
     }
   ]
